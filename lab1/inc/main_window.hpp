@@ -6,19 +6,21 @@
 #include <gtkmm/button.h>
 #include <gtkmm/label.h>
 #include <gtkmm/box.h>
+#include <memory>
 
 
 #include "status_bar_module/status_bar_module.hpp"
 #include "main_area/password_input_module/password_input_module.hpp"
 #include "main_area/control_module/control_module.hpp"
+#include "module.hpp"
 
 
 class main_window : public Gtk::Window
 {
     private: Gtk::Box main_container_;
-    private: status_bar_module status_bar_module_;
-    private: password_input_module password_input_module_;
-    private: control_module control_module_;
+    private: std::unique_ptr<module> status_bar_module_;
+    private: std::unique_ptr<module> password_input_module_;
+    private: std::unique_ptr<module> control_module_;
 
 
     public: main_window();
