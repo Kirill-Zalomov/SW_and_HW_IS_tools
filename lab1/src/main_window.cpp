@@ -13,8 +13,11 @@ main_window::main_window()
     main_container_.set_valign(Gtk::Align::FILL);
     main_container_.set_orientation(Gtk::Orientation::VERTICAL);
 
-    status_bar_ = status_bar_module("Приложение запущено.");
-    main_container_.append(status_bar_.get_module_box());
+    status_bar_module_ = status_bar_module("Приложение запущено.");
+    main_container_.append(status_bar_module_.get_module_box());
+
+    password_input_module_ = password_input_module();
+    main_container_.append(password_input_module_.get_module_box());
 
     set_child(main_container_);
 }
