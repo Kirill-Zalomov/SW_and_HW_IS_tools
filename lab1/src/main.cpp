@@ -21,11 +21,3 @@ int main(int argc, char* argv[])
     apply_system_theme();
     return app->make_window_and_run<main_window>(argc, argv);
 }
-
-
-//int main(int argc, char* argv[])
-//{
-//    setenv("GTK_THEME", "Breeze", 1);
-//    auto app = Gtk::Application::create("org.gtkmm.example");
-//    return app->make_window_and_run<main_window>(argc, argv);
-//}

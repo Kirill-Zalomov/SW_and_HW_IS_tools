@@ -9,10 +9,11 @@
 #include <memory>
 
 
+#include "module.hpp"
 #include "status_bar_module/status_bar_module.hpp"
 #include "main_area/password_input_module/password_input_module.hpp"
 #include "main_area/control_module/control_module.hpp"
-#include "module.hpp"
+#include "main_area/devices_list_module/devices_list_module.hpp"
 
 
 class main_window : public Gtk::Window
@@ -21,6 +22,7 @@ class main_window : public Gtk::Window
     private: std::unique_ptr<module> status_bar_module_;
     private: std::unique_ptr<module> password_input_module_;
     private: std::unique_ptr<module> control_module_;
+    private: std::unique_ptr<module> devices_list_module_;
 
 
     public: main_window();

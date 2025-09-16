@@ -22,5 +22,8 @@ main_window::main_window()
     control_module_ = std::make_unique<control_module>();
     main_container_.append(control_module_->get_module_box());
 
+    devices_list_module_ = std::make_unique<devices_list_module>();
+    main_container_.append(devices_list_module_->get_module_box());
+
     set_child(main_container_);
 }

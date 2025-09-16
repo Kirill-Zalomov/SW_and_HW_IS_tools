@@ -4,9 +4,9 @@
 #include <glibmm/ustring.h>
 
 
-class Device {
+class device {
 public:
-    Device(const Glib::ustring& vendor = "",
+    device(const Glib::ustring& vendor = "",
            const Glib::ustring& uuid = "",
            const Glib::ustring& name = "");
 

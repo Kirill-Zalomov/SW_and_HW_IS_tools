@@ -21,6 +21,8 @@ set(SOURCES
     "src/status_bar_module/status_bar_module.cpp"
     "src/main_area/password_input_module/password_input_module.cpp"
     "src/main_area/control_module/control_module.cpp"
+    "src/main_area/devices_list_module/device.cpp"
+    "src/main_area/devices_list_module/devices_list_module.cpp"
 )
 
 
