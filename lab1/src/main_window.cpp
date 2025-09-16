@@ -19,5 +19,8 @@ main_window::main_window()
     password_input_module_ = password_input_module();
     main_container_.append(password_input_module_.get_module_box());
 
+    control_module_ = control_module();
+    main_container_.append(control_module_.get_module_box());
+
     set_child(main_container_);
 }
