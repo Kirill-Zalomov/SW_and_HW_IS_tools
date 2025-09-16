@@ -23,6 +23,7 @@ set(SOURCES
     "src/main_area/control_module/control_module.cpp"
     "src/main_area/devices_list_module/device.cpp"
     "src/main_area/devices_list_module/devices_list_module.cpp"
+    "src/main_area/file_viewer/file_tree_module.cpp"
 )
 
 

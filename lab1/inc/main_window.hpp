@@ -1,5 +1,4 @@
-#ifndef MAIN_WINDOW_HPP
-#define MAIN_WINDOW_HPP
+#pragma once
 
 
 #include <gtkmm/window.h>
@@ -27,7 +26,3 @@ class main_window : public Gtk::Window
 
     public: main_window();
 };
-
-
-#endif // MAIN_WINDOW_HPP
-

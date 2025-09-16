@@ -1,5 +1,4 @@
-#ifndef STATUS_BAR_MODULE_HPP
-#define STATUS_BAR_MODULE_HPP
+#pragma once
 
 
 #include <gtkmm/button.h>
@@ -29,6 +28,3 @@ class status_bar_module : public status_bar, public module
 
     private: void configure_box() override;
 };
-
-
-#endif // STATUS_BAR_MODULE_HPP

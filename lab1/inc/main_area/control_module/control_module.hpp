@@ -1,5 +1,4 @@
-#ifndef CONTROL_MODULE_HPP
-#define CONTROL_MODULE_HPP
+#pragma once
 
 
 #include <gtkmm/box.h>
@@ -25,6 +24,3 @@ class control_module : public module
     public:  Gtk::Box& get_module_box() override;
     private: void configure_box() override;
 };
-
-
-#endif // CONTROL_MODULE_HPP

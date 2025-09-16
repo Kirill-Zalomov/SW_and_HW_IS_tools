@@ -1,5 +1,4 @@
-#ifndef PASSWORD_INPUT_MODULE
-#define PASSWORD_INPUT_MODULE
+#pragma once
 
 
 #include <gtkmm/box.h>
@@ -27,6 +26,3 @@ class password_input_module : public password_input, public module
 
     private: void configure_box() override;
 };
-
-
-#endif // PASSWORD_INPUT_MODULE
