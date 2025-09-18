@@ -20,16 +20,15 @@ Gtk::Box& control_module::get_module_box()
 
 void control_module::configure_box()
 {
-    // Настройка шрифта для label через Pango attributes
-    auto attr_list = Pango::AttrList();
-    auto attr_size = Pango::Attribute::create_attr_size(12 * PANGO_SCALE);
-    attr_list.insert(attr_size);
-
-    inviting_label_.set_attributes(attr_list);
     inviting_label_.set_halign(Gtk::Align::START);
+    inviting_label_.set_valign(Gtk::Align::START);
+    inviting_label_.set_hexpand(true);
+    inviting_label_.set_vexpand(false);
     inviting_label_.set_margin_bottom(5);
 
     box_for_buttons_.set_halign(Gtk::Align::FILL);
+    box_for_buttons_.set_hexpand(true);
+    box_for_buttons_.set_vexpand(false);
     box_for_buttons_.set_orientation(Gtk::Orientation::HORIZONTAL);
 
     box_for_buttons_.append(button_encrypt_file_);
@@ -39,6 +38,9 @@ void control_module::configure_box()
     box_for_buttons_.set_spacing(8);
 
     control_module_box_.set_halign(Gtk::Align::FILL);
+    control_module_box_.set_valign(Gtk::Align::FILL);
+    box_for_buttons_.set_hexpand(true);
+    box_for_buttons_.set_vexpand(false);
     control_module_box_.set_orientation(Gtk::Orientation::VERTICAL);
     control_module_box_.set_spacing(8);
     control_module_box_.set_margin(8);
