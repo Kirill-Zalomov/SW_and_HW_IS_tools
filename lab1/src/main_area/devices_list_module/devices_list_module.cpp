@@ -47,7 +47,8 @@ void devices_list_module::add_device(const device& device)
     );
 
     // Добавляем отступы и стиль
-    device_button.set_margin(5);
+    device_button.set_margin_start(16);
+    device_button.set_margin_bottom(16);
     device_button.set_halign(Gtk::Align::START);
     device_button.set_valign(Gtk::Align::START);
 
@@ -91,27 +92,32 @@ void devices_list_module::configure_box()
     title_label_.set_halign(Gtk::Align::START);
     title_label_.set_valign(Gtk::Align::START);
     title_label_.set_margin_bottom(10);
+    title_label_.set_margin_top(10);
+    title_label_.set_margin_start(16);
     title_label_.set_hexpand(true);
 
+    right_side_separator_.set_orientation(Gtk::Orientation::VERTICAL);
+
     // Настраиваем контейнер устройств
-    devices_list_module_box_.set_halign(Gtk::Align::FILL);
+    devices_list_module_box_.set_halign(Gtk::Align::START);
     devices_list_module_box_.set_valign(Gtk::Align::START);
-    devices_list_module_box_.set_hexpand(true);
-    devices_list_module_box_.set_vexpand(false);
+    devices_list_module_box_.set_hexpand(false);
+    devices_list_module_box_.set_vexpand(true);
     devices_list_module_box_.set_spacing(5);
 
     // Настраиваем основной контейнер
     main_box_.set_halign(Gtk::Align::START);
-    main_box_.set_valign(Gtk::Align::START);
+    main_box_.set_valign(Gtk::Align::FILL);
+    main_box_.set_orientation(Gtk::Orientation::HORIZONTAL);
     main_box_.set_hexpand(true);
     main_box_.set_vexpand(false);
-    main_box_.set_margin(10);
     main_box_.set_spacing(10);
-    main_box_.set_size_request(400, -1);
+    main_box_.set_size_request(300, -1);
 
     // Добавляем элементы в основной контейнер
-    main_box_.append(title_label_);
+    devices_list_module_box_.append(title_label_);
     main_box_.append(devices_list_module_box_);
+    main_box_.append(right_side_separator_);
 }
 
 

@@ -8,7 +8,7 @@ password_input_module::password_input_module()
 
     password_textfield_.set_show_peek_icon(true);
     password_textfield_.set_margin_start(8);
-    password_textfield_.set_size_request(200, 30);
+    password_textfield_.set_size_request(300, 30);
 
     configure_box();
 }

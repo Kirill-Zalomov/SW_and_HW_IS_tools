@@ -6,6 +6,7 @@
 #include <gtkmm/label.h>
 #include <gtkmm/button.h>
 #include <gtkmm/image.h>
+#include <gtkmm/separator.h>
 #include <vector>
 #include <memory>
 
@@ -20,6 +21,7 @@ class devices_list_module : public devices_list, public module
     private: Gtk::Box main_box_;
     private: Gtk::Label title_label_;
     private: Gtk::Box devices_list_module_box_;
+    private: Gtk::Separator right_side_separator_;
     private: std::vector<device> devices_;
     private: std::vector<Gtk::Button> device_buttons_;
 
